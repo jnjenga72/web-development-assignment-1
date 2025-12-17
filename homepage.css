@@ -1,0 +1,47 @@
+
+img {
+    width: 190px;
+    height: 175px;
+    border-radius: 50px;
+    border-color: black;
+  
+
+}
+.dark{
+    background-color: rgb(32, 32, 32);
+    color: white;
+}
+img:hover{
+
+   transition-delay: .5s;
+    transform: scale(150%);
+    transition: ease-in-out;
+    transition: 0.5s;
+    
+}
+
+    
+button{
+    width: 100px;
+    height: 20px;
+    border-radius: 50px;
+    background-color: aqua;
+    box-sizing: border-box;
+}
+button:hover{
+    background-color: brown;
+    color: aliceblue;
+    width: 105px ;
+    height: 30px;
+    transition: 0.25s;
+    border-radius: 50px;
+    align-content: center;
+}
+button:active{
+     background-color: brown;
+     color: aliceblue;
+}
+label{
+    font: bold;
+    font-size: 32px;
+}

@@ -1,0 +1,40 @@
+body {
+
+    display: flexbox;
+    background-color: lightgray;
+    display: inline-flex;
+    flex-direction: column;
+    
+
+}
+
+    
+input[type="submit"]{
+    width: 200px;
+    height: 25px;
+    border-radius: 15px;
+    margin-top: 10px;
+    cursor: pointer;
+   font-display: block;
+    align-items: center;
+    align-content: center;
+    text-align: center;
+    display: flex;
+    background-color: darkorange;
+    border-radius: 50px;
+    text-align: center;
+    justify-content: center;
+}
+input[type="submit"]:hover {
+    cursor: pointer;
+    border-radius: 15px;
+    background-color: brown;
+    color: aliceblue;
+    
+}
+input[type="submit"]:active{
+     background-color: rgb(39, 235, 95);
+     color: aliceblue;
+}
+
+    

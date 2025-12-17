@@ -1,0 +1,56 @@
+body{
+    background-color: rgb(6, 65, 244);
+    background: url(bg.jpg);
+}
+
+
+h1 {
+    
+    color:rgb(9, 9, 9);
+    text-decoration: underline;
+    text-transform: uppercase;
+    text-decoration-line: underline;
+    text-align: center;
+    
+}
+h2 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-style: italic;
+    text-decoration: underline;
+    text-align: center;
+}
+h3 {
+    font-style: normal;
+    font-weight: lighter;
+    color: rgb(17, 17, 17);
+}
+h4{
+    text-align: center;
+    font-size: 44px;
+}
+button{
+    width: 100px;
+    height: 20px;
+    border-radius: 50px;
+    justify-content: end;
+    background-color: aqua;
+    place-items: inherit;
+}
+button:hover{
+    background-color: brown;
+    color: aliceblue;
+    width: 105px ;
+    height: 30px;
+    transition: 0.25s;
+    border-radius: 50px;
+    align-content: center;
+}
+button:active{
+     background-color: brown;
+     color: aliceblue;
+}
+.dashboard{
+    align-items: center;
+    text-align: center;
+    
+}
